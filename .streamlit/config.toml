@@ -1,0 +1,17 @@
+[theme]
+primaryColor = "#000000"
+backgroundColor = "#ebdce4"
+textColor = "#000000"
+font = "Inter"
+
+[server]
+runOnSave = true
+
+[client]
+showErrorDetails = false
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "fonts/Inter-Medium.otf"
+weight = 200
+style = "normal"
