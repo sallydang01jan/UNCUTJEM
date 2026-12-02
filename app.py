@@ -48,16 +48,16 @@ st.markdown("""### 3 phần chính""")
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    if st.button("Phân tích mùa", key="btn_phan_tich_mua", use_container_width=True):
-        st.switch_page("pages/Phân_tích_mùa.py")
+    if st.button("Kế hoạch Startup", key="btn_startup", use_container_width=True):
+        st.switch_page("pages/Kế_hoạch_Startup.py")
 
 with col2:
     if st.button("Mô phỏng dự đoán đầu tư", key="btn_du_doan_dau_tu", use_container_width=True):
         st.switch_page("pages/Mô_phỏng_dự_đoán_đầu_tư.py")
 
 with col3:
-    if st.button("Kế hoạch Startup", key="btn_startup", use_container_width=True):
-        st.switch_page("pages/Kế_hoạch_Startup.py")
+    if st.button("Phân tích mùa", key="btn_phan_tich_mua", use_container_width=True):
+        st.switch_page("pages/Phân_tích_mùa.py")
 
 st.divider()
 
