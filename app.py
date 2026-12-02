@@ -32,7 +32,7 @@ with col2:
 st.subheader("Tổng quan bài dự án")
 col1, col2 = st.columns(2)
 with col1:
-    st.write("""Chào mừng bạn đến với UNCUTJEM – dự án cuối khóa tâm huyết của mình, nơi tổng hợp và chia sẻ những góc nhìn thực tế từ quá trình phân tích dữ liệu bài bản.
+    st.write("""Chào mừng bạn đến với UNCUTJEM - dự án cuối khóa tâm huyết của mình, nơi tổng hợp và chia sẻ những góc nhìn thực tế từ quá trình phân tích dữ liệu bài bản.
 Tại đây, bạn có thể khám phá ba nội dung chính:
 - Báo cáo phân tích theo mùa: Cập nhật biến động thị trường, nhận diện xu hướng và cơ hội qua từng giai đoạn.
 - Mô hình dự đoán đầu tư: Các công cụ định lượng từ dữ liệu thực tế giúp đánh giá rủi ro và tìm điểm sáng tiềm năng.
