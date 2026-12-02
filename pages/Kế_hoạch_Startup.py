@@ -18,7 +18,7 @@ st.header("Kế hoạch Startup")
 
 st.subheader("1. Giới thiệu thương hiệu")
 
-col1, col2 = st.columns([9, 15])
+col1, col2 = st.columns([10, 15])
 
 with col1:
     st.image("assets/image/U.png", width=700)
