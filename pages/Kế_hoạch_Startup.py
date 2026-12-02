@@ -98,10 +98,7 @@ with col3:
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 
 # Đọc file
-st.subheader("4. Doanh thu")
-st.write("#### Doanh thu cao nhất")
-
-st.subheader("5. Đọc file")
+st.subheader("4. Đọc file")
 @st.cache_data
 def load_data():
     du_lieu_kinh_doanh = pd.read_csv("data/main_data/ke_hoach_startup.csv")
@@ -121,8 +118,8 @@ profit_margin = (total_profit / total_revenue) * 100
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 
 # Hiển thị các chỉ số lên Streamlit
-st.subheader("6. Tổng quan tài chính")
-st.write("#### 6.1. Tính toán các chỉ số tài chính")
+st.subheader("5. Tổng quan tài chính")
+st.write("#### 5.1. Tính toán các chỉ số tài chính")
 
 col1, col2, col3, col4 = st.columns([2, 2, 2, 1])
 
@@ -157,8 +154,8 @@ st.write("""### Nhận xét:
 """)
 
 # Biểu đồ doanh thu theo thời gian
-st.subheader("7. Tổng quan tài chính")
-st.write("#### 7.1. Biểu đồ doanh thu theo thời gian")
+st.subheader("6. Tổng quan tài chính")
+st.write("#### 6.1. Biểu đồ doanh thu theo thời gian")
 
 fig, ax = plt.subplots(figsize=(12, 5))
 
@@ -186,7 +183,7 @@ Doanh thu theo tháng có sự biến động rất mạnh và thiếu ổn đ�
 - **Giai đoạn bứt phá:** Đạt đỉnh cao nhất gần 1 tỷ VNĐ vào tháng 02/2026, ngoài ra cũng duy trì mức cao trên 0,7 tỷ VNĐ vào cuối năm 2025 (tháng 10, 11) và các tháng 04, 06/2026.
 - **Xu hướng gần nhất:** Sau nhịp phục hồi nhẹ vào tháng 08/2026 (gần 0,7 tỷ VNĐ), doanh thu đang có dấu hiệu sụt giảm liên tiếp từ tháng 09 đến tháng 11/2026 (về mức hơn 0,25 tỷ VNĐ).""")
 
-st.write("#### 7.2. Biểu đồ so sánh doanh thu, chi phí và lợi nhuận")
+st.write("#### 6.2. Biểu đồ so sánh doanh thu, chi phí và lợi nhuận")
 
 fig, ax = plt.subplots(figsize=(12, 5))
 
@@ -211,7 +208,7 @@ Biểu đồ cho thấy tình hình tài chính biến động mạnh theo chu k
 - **Đỉnh và đáy rõ rệt:** Lợi nhuận đạt đỉnh gần 0,93 tỷ VNĐ vào tháng 02/2026 và chạm đáy (gần như hòa vốn, khoảng 0,05 tỷ VNĐ) vào tháng 06/2025 và 07/2026.
 - **Cảnh báo gần nhất:** Giai đoạn từ tháng 09 đến 11/2026 ghi nhận đà giảm sâu của cả doanh thu lẫn lợi nhuận, đặc biệt tháng 10/2026 chi phí bất ngờ tăng vọt lên gần 0,18 tỷ VNĐ làm thu hẹp đáng kể biên lợi nhuận.""")
 
-st.write("#### 7.3. Biểu đồ cơ cấu chi phí")
+st.write("#### 6.3. Biểu đồ cơ cấu chi phí")
 
 cost_data = {
     "Tiền thuê mặt bằng": du_lieu_kinh_doanh["Rent_Cost_VND"].sum(),
@@ -258,8 +255,8 @@ worst_month = du_lieu_kinh_doanh.loc[
 
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 
-st.subheader("8. Phân tích và đánh giá tình hình tài chính")
-st.write("#### 8.1. Đánh giá hiệu quả kinh doanh")
+st.subheader("7. Phân tích và đánh giá tình hình tài chính")
+st.write("#### 7.1. Đánh giá hiệu quả kinh doanh")
 
 st.write(f"Doanh thu trung bình: {average_revenue:,.0f} ₫")
 st.write(f"Chi phí trung bình: {average_cost:,.0f} ₫")
@@ -281,13 +278,13 @@ tang_truong = (
     / first_revenue
 ) * 100
 
-st.write("#### 8.2. Xu hướng doanh thu")
+st.write("#### 7.2. Xu hướng doanh thu")
 st.write(f"Tăng trưởng doanh thu: {tang_truong:.2f}%")
 
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 # Đánh giá tiềm năng đầu tư
-st.subheader("9. Kêu gọi đầu tư")
-st.write("#### 9.1 Đánh giá tiềm năng đầu tư")
+st.subheader("8. Kêu gọi đầu tư")
+st.write("#### 8.1 Đánh giá tiềm năng đầu tư")
 
 if profit_margin > 0:
     st.success(
@@ -298,7 +295,7 @@ else:
         "Dữ liệu ghi nhận kết quả kinh doanh chưa có lãi. Cần xem xét lại chi phí và chiến lược kinh doanh."
     )
 
-st.write("#### 9.2 Định hướng sử dung vốn đầu tư")
+st.write("#### 8.2 Định hướng sử dung vốn đầu tư")
 st.write("""
 UNCUTJEM hướng đến việc sử dụng nguồn vốn đầu tư để:
 
