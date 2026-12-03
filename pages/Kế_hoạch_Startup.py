@@ -144,7 +144,7 @@ with col3:
 with col4:
     st.metric(
         "Tỷ suất lợi nhuận:",
-        f"{profit_margin:,.0f} ₫"
+        f"{profit_margin:,.0f} %"
     )
 
 st.write("""### Nhận xét:
