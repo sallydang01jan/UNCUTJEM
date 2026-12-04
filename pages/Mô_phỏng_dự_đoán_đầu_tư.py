@@ -402,7 +402,7 @@ mse = mean_squared_error(y_test, y_pred)
 rmse = np.sqrt(mse)
 r2 = r2_score(y_test, y_pred)
 
-col1, col2, col3, col4 = st.columns(4)
+col1, col2, col3, col4 = st.columns([2,2,2,1])
 with col1:
     st.metric("MAE (Sai số tuyệt đối trung bình):", f"{mae:,.2f} ₫")
 with col2:
