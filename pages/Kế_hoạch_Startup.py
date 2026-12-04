@@ -154,7 +154,7 @@ st.write("""### Nhận xét:
 """)
 
 # Biểu đồ doanh thu theo thời gian
-st.subheader("6. Tổng quan tài chính")
+st.subheader("6. Biểu đồ")
 st.write("#### 6.1. Biểu đồ doanh thu theo thời gian")
 
 fig, ax = plt.subplots(figsize=(12, 5))
