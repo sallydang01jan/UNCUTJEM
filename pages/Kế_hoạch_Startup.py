@@ -16,6 +16,15 @@ with right:
 
 st.header("Kế hoạch Startup")
 
+st.write("### Mục tiêu:")
+st.write("""
+- Giới thiệu UNCUTJEM.
+- Business Model Canvas.
+- Phân tích thị trường.
+- Chiến lược kinh doanh.
+- Kế hoạch tài chính và gọi vốn.
+""")
+
 st.subheader("1. Giới thiệu thương hiệu")
 
 col1, col2 = st.columns([10, 15])
