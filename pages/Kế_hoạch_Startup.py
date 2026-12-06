@@ -283,9 +283,12 @@ first_revenue = du_lieu_kinh_doanh.iloc[0]["Revenue_VND"]
 last_revenue = du_lieu_kinh_doanh.iloc[-1]["Revenue_VND"]
 
 tang_truong = (
-    (last_revenue - first_revenue)
+    (last_revenue + first_revenue)
     / first_revenue
 ) * 100
+
+st.write("#### 7.2. Xu hướng doanh thu")
+st.write(f"Tăng trưởng doanh thu: {tang_truong:.2f}%")
 
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 # Đánh giá tiềm năng đầu tư
