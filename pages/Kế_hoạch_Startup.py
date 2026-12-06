@@ -14,6 +14,13 @@ with left:
 with right:
     st.title("♡ UNCUTJEM ♡")
 
+# Nội dung mục tiêu trong sidebar
+st.sidebar.write("""
+- Báo cáo phân tích theo mùa: Cập nhật biến động thị trường, nhận diện xu hướng và cơ hội qua từng giai đoạn.
+- Mô hình dự đoán đầu tư: Các công cụ định lượng từ dữ liệu thực tế giúp đánh giá rủi ro và tìm điểm sáng tiềm năng.
+- Lộ trình kế hoạch startup: Chiến lược hoàn chỉnh từ mô hình kinh doanh, tài chính đến các bước triển khai thực tế.
+""")
+
 st.header("Kế hoạch Startup")
 
 st.write("### Mục tiêu:")
