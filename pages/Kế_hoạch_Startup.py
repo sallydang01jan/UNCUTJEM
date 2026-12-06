@@ -287,9 +287,6 @@ tang_truong = (
     / first_revenue
 ) * 100
 
-st.write("#### 7.2. Xu hướng doanh thu")
-st.write(f"Tăng trưởng doanh thu: {tang_truong:.2f}%")
-
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 # Đánh giá tiềm năng đầu tư
 st.subheader("8. Kêu gọi đầu tư")
