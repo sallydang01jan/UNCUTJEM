@@ -6,7 +6,7 @@ st.set_page_config(page_title="Kế hoạch Startup - UNCUTJEM", layout="wide", 
 st.logo("assets/image/background-removed.png")
 
 if st.button("← Quay lại"):
-    st.switch_page("app.py")
+    st.switch_page("Trang_chủ.py")
 
 left, right = st.columns([1, 15], vertical_alignment="center")
 with left:
