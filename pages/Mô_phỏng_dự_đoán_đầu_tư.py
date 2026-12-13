@@ -111,74 +111,78 @@ st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png
 
 # Trực quan hóa doanh thu và các khoản chi phí
 st.subheader("3. Trực quan hóa/Phân tích phân phối dữ liệu")
-st.write("#### 3.1 Histogram doanh thu")
 
-fig, ax = plt.subplots(figsize=(10, 5))
+col1, col2 = st.columns(2)
+with col1:
+    st.write("#### 3.1 Histogram doanh thu")
 
-sns.histplot(
-    data=du_lieu_dau_tu,
-    x="Revenue/Sales (₫)",
-    bins=8,
-    kde=True,
-    color="pink",
-    ax=ax
-)
-
-ax.set_title("Phân bổ doanh thu", fontweight="bold")
-ax.set_ylabel("Doanh thu (₫)")
-ax.set_xlabel("Tần suất xuất hiện")
-
-st.pyplot(fig)
-plt.close(fig)
-
-st.write("""### **Nhận xét:**
-
-- **Mức độ tập trung:** Doanh thu chủ yếu nằm trong khoảng 279–536 triệu đồng (13/23 tháng), nhóm doanh thu cao 830–910 triệu đồng chiếm 5/23 tháng.
-- **Khoảng phổ biến nhất:** 440–515 triệu đồng, xuất hiện nhiều nhất với 7 tháng.
-- **Dạng phân phối:** Lệch phải và có xu hướng đa đỉnh. Doanh thu trung bình (563 triệu đồng) cao hơn trung vị (486,6 triệu đồng) do một số tháng có doanh thu đột biến.
-
-### **Kết luận:**
-
-Doanh thu chủ yếu tập trung ở mức trung bình, khoảng 210–540 triệu đồng. Một số tháng có doanh thu cao trên 760 triệu đồng làm phân phối lệch phải và kéo giá trị trung bình lên cao hơn trung vị.""")
-
-st.write("#### 3.2 Histogram chi phí")
-
-cac_khoan_chi_phi = [
-    "Rent Cost (₫)",
-    "Advertising Budget (₫)",
-    "Product Cost (₫)",
-    "Marketing Cost (₫)",
-    "Other Business Costs (₫)"
-]
-
-for chi_phi in cac_khoan_chi_phi:
-    fig, ax = plt.subplots(figsize=(9, 4))
+    fig, ax = plt.subplots(figsize=(10, 5))
 
     sns.histplot(
         data=du_lieu_dau_tu,
-        x=chi_phi,
+        x="Revenue/Sales (₫)",
         bins=8,
         kde=True,
         color="pink",
         ax=ax
     )
 
-    ax.set_title(f"Phân bổ {chi_phi}", fontweight="bold")
-    ax.set_ylabel(chi_phi)
-    ax.set_xlabel("Tần suất xuất hiện (số lượng)")
+    ax.set_title("Phân bổ doanh thu", fontweight="bold")
+    ax.set_ylabel("Doanh thu (₫)")
+    ax.set_xlabel("Tần suất xuất hiện")
 
     st.pyplot(fig)
     plt.close(fig)
 
-st.write("""### **Nhận xét:**
+    st.write("""### **Nhận xét:**
 
-- **Chi phí biến động lớn:** Marketing Cost dao động từ 11,03–98,23 triệu đồng, trong khi Advertising Budget dao động từ 100.000–600.000 đồng.
-- **Chi phí ổn định:** Rent Cost ổn định nhất, chỉ dao động 3 triệu đồng giữa hai mức 25 và 28 triệu đồng. Product Cost tập trung chủ yếu trong khoảng 400.000–1.000.000 đồng (20/23 tháng).
-- **Giá trị bất thường:** Sau khi làm sạch dữ liệu, các nhóm chi phí không còn xuất hiện outlier đáng kể, đặc biệt Product Cost đã có phân phối liên tục và ổn định hơn.
+    - **Mức độ tập trung:** Doanh thu chủ yếu nằm trong khoảng 279–536 triệu đồng (13/23 tháng), nhóm doanh thu cao 830–910 triệu đồng chiếm 5/23 tháng.
+    - **Khoảng phổ biến nhất:** 440–515 triệu đồng, xuất hiện nhiều nhất với 7 tháng.
+    - **Dạng phân phối:** Lệch phải và có xu hướng đa đỉnh. Doanh thu trung bình (563 triệu đồng) cao hơn trung vị (486,6 triệu đồng) do một số tháng có doanh thu đột biến.
 
-### **Kết luận:**
+    ### **Kết luận:**
 
-Cơ cấu chi phí có sự phân hóa rõ rệt: Rent Cost ổn định nhất, Product Cost tập trung quanh vùng giá trị trung tâm, trong khi Marketing Cost và Advertising Budget có biên độ biến động lớn, linh hoạt theo từng tháng kinh doanh.""")
+    Doanh thu chủ yếu tập trung ở mức trung bình, khoảng 210–540 triệu đồng. Một số tháng có doanh thu cao trên 760 triệu đồng làm phân phối lệch phải và kéo giá trị trung bình lên cao hơn trung vị.""")
+
+with col2:
+    st.write("#### 3.2 Histogram chi phí")
+
+    cac_khoan_chi_phi = [
+        "Rent Cost (₫)",
+        "Advertising Budget (₫)",
+        "Product Cost (₫)",
+        "Marketing Cost (₫)",
+        "Other Business Costs (₫)"
+    ]
+
+    for chi_phi in cac_khoan_chi_phi:
+        fig, ax = plt.subplots(figsize=(9, 4))
+
+        sns.histplot(
+            data=du_lieu_dau_tu,
+            x=chi_phi,
+            bins=8,
+            kde=True,
+            color="pink",
+            ax=ax
+        )
+
+        ax.set_title(f"Phân bổ {chi_phi}", fontweight="bold")
+        ax.set_ylabel(chi_phi)
+        ax.set_xlabel("Tần suất xuất hiện (số lượng)")
+
+        st.pyplot(fig)
+        plt.close(fig)
+
+    st.write("""### **Nhận xét:**
+
+    - **Chi phí biến động lớn:** Marketing Cost dao động từ 11,03–98,23 triệu đồng, trong khi Advertising Budget dao động từ 100.000–600.000 đồng.
+    - **Chi phí ổn định:** Rent Cost ổn định nhất, chỉ dao động 3 triệu đồng giữa hai mức 25 và 28 triệu đồng. Product Cost tập trung chủ yếu trong khoảng 400.000–1.000.000 đồng (20/23 tháng).
+    - **Giá trị bất thường:** Sau khi làm sạch dữ liệu, các nhóm chi phí không còn xuất hiện outlier đáng kể, đặc biệt Product Cost đã có phân phối liên tục và ổn định hơn.
+
+    ### **Kết luận:**
+
+    Cơ cấu chi phí có sự phân hóa rõ rệt: Rent Cost ổn định nhất, Product Cost tập trung quanh vùng giá trị trung tâm, trong khi Marketing Cost và Advertising Budget có biên độ biến động lớn, linh hoạt theo từng tháng kinh doanh.""")
 
 st.image("assets/image/tumblr_6cdfce5923471187cb78b1b075d80e93_b03f21ff_2048.png")
 

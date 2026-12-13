@@ -30,7 +30,7 @@ with col2:
         ### Năm sinh: 31/12/2008
         ### Tuổi: 17
         ### Tên tiếng Anh: Sally
-        ### Học lớp: PT - C4K - CSA03 - HB
+        ### Học lớp: PT - CSA03
         ### Sở thích: Sáng tạo, nghe nhạc, hội họa, nấu ăn, 
         ### viết truyện, và học tập
         """)
@@ -49,9 +49,17 @@ Hy vọng những chia sẻ này sẽ mang lại cho bạn nhiều góc nhìn gi
 with col2:
     st.image("assets/image/uncutjem (3).png", width=800)
 
+st.subheader("Ngôn ngữ sử dụng")
+st.markdown("""
+- Python (ngôn ngữ chính)
+- Pandas + NumPy (Nhập, xử lí và phân tích file)
+- Matplotlib + Seaborn (Trực quan hóa)
+- Scikit-learn (Machine Learning)
+- Streamlit (Đưa kết quả lên trang web mà không cần code)
+""")
 
 # 3 phần chính
-st.markdown("""### 3 phần chính""")
+st.subheader("3 phần chính")
 
 col1, col2, col3 = st.columns(3)
 
