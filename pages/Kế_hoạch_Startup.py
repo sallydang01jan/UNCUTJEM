@@ -171,63 +171,58 @@ st.write("""### Nhận xét:
 
 # Biểu đồ doanh thu theo thời gian
 st.subheader("6. Biểu đồ")
+st.write("#### 6.1. Biểu đồ doanh thu theo thời gian")
 
-col1, col2 = st.columns(2)
+fig, ax = plt.subplots(figsize=(12, 5))
 
-with col1:
-    st.write("#### 6.1. Biểu đồ doanh thu theo thời gian")
+ax.plot(
+    du_lieu_kinh_doanh["Date"],
+    du_lieu_kinh_doanh["Revenue_VND"],
+    marker="o",
+    label="Doanh thu"
+)
 
-    fig, ax = plt.subplots(figsize=(12, 5))
+ax.set_title("Doanh thu theo tháng (01/2025 - 11/2026)")
+ax.set_xlabel("Thời gian")
+ax.set_ylabel("Doanh thu (VND)")
+ax.tick_params(axis="x", rotation=45)
+ax.legend()
+ax.grid(True)
 
-    ax.plot(
-        du_lieu_kinh_doanh["Date"],
-        du_lieu_kinh_doanh["Revenue_VND"],
-        marker="o",
-        label="Doanh thu"
-    )
+plt.tight_layout()
+st.pyplot(fig)
+plt.close(fig)
 
-    ax.set_title("Doanh thu theo tháng (01/2025 - 11/2026)")
-    ax.set_xlabel("Thời gian")
-    ax.set_ylabel("Doanh thu (VND)")
-    ax.tick_params(axis="x", rotation=45)
-    ax.legend()
-    ax.grid(True)
+st.write(""" ### Nhận xét: 
+Doanh thu theo tháng có sự biến động rất mạnh và thiếu ổn định, nhưng ghi nhận mức tăng trưởng bứt phá vào đầu năm 2026.
+- **Giai đoạn thấp điểm:** Doanh thu chạm đáy dưới 0,2 tỷ VNĐ vào các tháng 06/2025, 08/2025 và 07/2026.
+- **Giai đoạn bứt phá:** Đạt đỉnh cao nhất gần 1 tỷ VNĐ vào tháng 02/2026, ngoài ra cũng duy trì mức cao trên 0,7 tỷ VNĐ vào cuối năm 2025 (tháng 10, 11) và các tháng 04, 06/2026.
+- **Xu hướng gần nhất:** Sau nhịp phục hồi nhẹ vào tháng 08/2026 (gần 0,7 tỷ VNĐ), doanh thu đang có dấu hiệu sụt giảm liên tiếp từ tháng 09 đến tháng 11/2026 (về mức hơn 0,25 tỷ VNĐ).""")
 
-    plt.tight_layout()
-    st.pyplot(fig)
-    plt.close(fig)
+st.write("#### 6.2. Biểu đồ so sánh doanh thu, chi phí và lợi nhuận")
 
-    st.write(""" ### Nhận xét: 
-    Doanh thu theo tháng có sự biến động rất mạnh và thiếu ổn định, nhưng ghi nhận mức tăng trưởng bứt phá vào đầu năm 2026.
-    - **Giai đoạn thấp điểm:** Doanh thu chạm đáy dưới 0,2 tỷ VNĐ vào các tháng 06/2025, 08/2025 và 07/2026.
-    - **Giai đoạn bứt phá:** Đạt đỉnh cao nhất gần 1 tỷ VNĐ vào tháng 02/2026, ngoài ra cũng duy trì mức cao trên 0,7 tỷ VNĐ vào cuối năm 2025 (tháng 10, 11) và các tháng 04, 06/2026.
-    - **Xu hướng gần nhất:** Sau nhịp phục hồi nhẹ vào tháng 08/2026 (gần 0,7 tỷ VNĐ), doanh thu đang có dấu hiệu sụt giảm liên tiếp từ tháng 09 đến tháng 11/2026 (về mức hơn 0,25 tỷ VNĐ).""")
+fig, ax = plt.subplots(figsize=(12, 5))
 
-with col2:
-    st.write("#### 6.2. Biểu đồ so sánh doanh thu, chi phí và lợi nhuận")
+ax.plot(du_lieu_kinh_doanh["Date"], du_lieu_kinh_doanh["Revenue_VND"], marker="o", label="Doanh thu")
+ax.plot(du_lieu_kinh_doanh["Date"], du_lieu_kinh_doanh["Recorded_Total_Cost_VND"], marker="o", label="Tổng chi phí")
+ax.plot(du_lieu_kinh_doanh["Date"], du_lieu_kinh_doanh["Estimated_Profit_VND"], marker="o", label="Lợi nhuận")
 
-    fig, ax = plt.subplots(figsize=(12, 5))
+ax.set_title("Tình hình tài chính theo tháng (01/2025 - 11/2026)")
+ax.set_xlabel("Thời gian")
+ax.set_ylabel("Giá trị (VND)")
+ax.tick_params(axis="x", rotation=45)
+ax.legend()
+ax.grid(True)
 
-    ax.plot(du_lieu_kinh_doanh["Date"], du_lieu_kinh_doanh["Revenue_VND"], marker="o", label="Doanh thu")
-    ax.plot(du_lieu_kinh_doanh["Date"], du_lieu_kinh_doanh["Recorded_Total_Cost_VND"], marker="o", label="Tổng chi phí")
-    ax.plot(du_lieu_kinh_doanh["Date"], du_lieu_kinh_doanh["Estimated_Profit_VND"], marker="o", label="Lợi nhuận")
+plt.tight_layout()
+st.pyplot(fig)
+plt.close(fig)
 
-    ax.set_title("Tình hình tài chính theo tháng (01/2025 - 11/2026)")
-    ax.set_xlabel("Thời gian")
-    ax.set_ylabel("Giá trị (VND)")
-    ax.tick_params(axis="x", rotation=45)
-    ax.legend()
-    ax.grid(True)
-
-    plt.tight_layout()
-    st.pyplot(fig)
-    plt.close(fig)
-
-    st.write("""### Nhận xét:
-    Biểu đồ cho thấy tình hình tài chính biến động mạnh theo chu kỳ mùa vụ nhưng duy trì được biên lợi nhuận rất tốt nhờ chi phí được kiểm soát ổn định ở mức thấp.
-    - **Biên lợi nhuận cao:** Đường lợi nhuận (xanh lá) luôn bám sát đường doanh thu (xanh dương) do tổng chi phí (cam) duy trì ổn định quanh mức 0,04 - 0,07 tỷ VNĐ trong phần lớn thời gian.
-    - **Đỉnh và đáy rõ rệt:** Lợi nhuận đạt đỉnh gần 0,93 tỷ VNĐ vào tháng 02/2026 và chạm đáy (gần như hòa vốn, khoảng 0,05 tỷ VNĐ) vào tháng 06/2025 và 07/2026.
-    - **Cảnh báo gần nhất:** Giai đoạn từ tháng 09 đến 11/2026 ghi nhận đà giảm sâu của cả doanh thu lẫn lợi nhuận, đặc biệt tháng 10/2026 chi phí bất ngờ tăng vọt lên gần 0,18 tỷ VNĐ làm thu hẹp đáng kể biên lợi nhuận.""")
+("""### Nhận xét:
+Biểu đồ cho thấy tình hình tài chính biến động mạnh theo chu kỳ mùa vụ nhưng duy trì được biên lợi nhuận rất tốt nhờ chi phí được kiểm soát ổn định ở mức thấp.
+- **Biên lợi nhuận cao:** Đường lợi nhuận (xanh lá) luôn bám sát đường doanh thu (xanh dương) do tổng chi phí (cam) duy trì ổn định quanh mức 0,04 - 0,07 tỷ VNĐ trong phần lớn thời gian.
+- **Đỉnh và đáy rõ rệt:** Lợi nhuận đạt đỉnh gần 0,93 tỷ VNĐ vào tháng 02/2026 và chạm đáy (gần như hòa vốn, khoảng 0,05 tỷ VNĐ) vào tháng 06/2025 và 07/2026.
+- **Cảnh báo gần nhất:** Giai đoạn từ tháng 09 đến 11/2026 ghi nhận đà giảm sâu của cả doanh thu lẫn lợi nhuận, đặc biệt tháng 10/2026 chi phí bất ngờ tăng vọt lên gần 0,18 tỷ VNĐ làm thu hẹp đáng kể biên lợi nhuận.""")
 
 st.write("#### 6.3. Biểu đồ cơ cấu chi phí")
 
