@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 import matplotlib.ticker as ticker
 import seaborn as sns
 import streamlit as st
+import streamlit.components.v1 as components
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import (
     mean_absolute_error,
@@ -761,6 +762,20 @@ st.markdown(
     </style>
     """,
     unsafe_allow_html=True
+)
+
+# Chỉnh âm lượng âm thanh
+volume_level = 0.2
+components.html(
+    f"""
+    <script>
+        var audios = window.parent.document.getElementsByTagName('audio');
+        for (var i = 0; i < audios.length; i++) {{
+            audios[i].volume = {volume_level};
+        }}
+    </script>
+    """,
+    height=0,
 )
 
 # Chân trang

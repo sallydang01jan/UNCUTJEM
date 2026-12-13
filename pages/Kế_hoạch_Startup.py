@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
+import streamlit.components.v1 as components
 
 st.set_page_config(page_title="Kế hoạch Startup - UNCUTJEM", layout="wide", page_icon="🌺")
 st.logo("assets/image/background-removed.png")
@@ -319,7 +320,7 @@ st.divider()
 # Chèn âm thanh
 st.audio("assets/audio/Style Savvy Apartment Theme.mp3", format="Audio/mp3", loop=True, autoplay=True)
 
-# Chân trang
+
 st.markdown(
     """
     <style>
@@ -331,6 +332,21 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+# Chỉnh âm lượng âm thanh
+volume_level = 0.2
+components.html(
+    f"""
+    <script>
+        var audios = window.parent.document.getElementsByTagName('audio');
+        for (var i = 0; i < audios.length; i++) {{
+            audios[i].volume = {volume_level};
+        }}
+    </script>
+    """,
+    height=0,
+)
+
+# Chân trang
 st.markdown(
     """
     <style>

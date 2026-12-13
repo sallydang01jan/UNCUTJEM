@@ -1,4 +1,5 @@
 import streamlit as st
+import streamlit.components.v1 as components
 
 st.set_page_config(page_title="Trang chủ - UNCUTJEM", layout="wide", page_icon="🌺")
 st.logo("assets/image/background-removed.png")
@@ -82,6 +83,20 @@ st.markdown(
     </style>
     """,
     unsafe_allow_html=True
+)
+
+# Chỉnh âm lượng âm thanh
+volume_level = 0.2
+components.html(
+    f"""
+    <script>
+        var audios = window.parent.document.getElementsByTagName('audio');
+        for (var i = 0; i < audios.length; i++) {{
+            audios[i].volume = {volume_level};
+        }}
+    </script>
+    """,
+    height=0,
 )
 
 # Chân trang
