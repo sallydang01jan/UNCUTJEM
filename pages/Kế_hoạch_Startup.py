@@ -223,7 +223,7 @@ with col2:
     st.pyplot(fig)
     plt.close(fig)
 
-    ("""### Nhận xét:
+    st.write("""### Nhận xét:
     Biểu đồ cho thấy tình hình tài chính biến động mạnh theo chu kỳ mùa vụ nhưng duy trì được biên lợi nhuận rất tốt nhờ chi phí được kiểm soát ổn định ở mức thấp.
     - **Biên lợi nhuận cao:** Đường lợi nhuận (xanh lá) luôn bám sát đường doanh thu (xanh dương) do tổng chi phí (cam) duy trì ổn định quanh mức 0,04 - 0,07 tỷ VNĐ trong phần lớn thời gian.
     - **Đỉnh và đáy rõ rệt:** Lợi nhuận đạt đỉnh gần 0,93 tỷ VNĐ vào tháng 02/2026 và chạm đáy (gần như hòa vốn, khoảng 0,05 tỷ VNĐ) vào tháng 06/2025 và 07/2026.
