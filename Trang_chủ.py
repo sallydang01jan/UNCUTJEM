@@ -11,13 +11,6 @@ with right:
 
 st.header("Trang chủ")
 
-# Nội dung mục tiêu trong sidebar
-st.sidebar.write("""
-- Báo cáo phân tích theo mùa: Cập nhật biến động thị trường, nhận diện xu hướng và cơ hội qua từng giai đoạn.
-- Mô hình dự đoán đầu tư: Các công cụ định lượng từ dữ liệu thực tế giúp đánh giá rủi ro và tìm điểm sáng tiềm năng.
-- Lộ trình kế hoạch startup: Chiến lược hoàn chỉnh từ mô hình kinh doanh, tài chính đến các bước triển khai thực tế.
-""")
-
 st.subheader("Giới thiệu bản thân")
 col1, col2 = st.columns([0.45, 1.5])
 with col1:
@@ -102,6 +95,21 @@ st.markdown(
     """,
     unsafe_allow_html=True
 )
+
+# Nội dung mục tiêu trong sidebar
+st.sidebar.write("""
+- Báo cáo phân tích theo mùa: Cập nhật biến động thị trường, nhận diện xu hướng và cơ hội qua từng giai đoạn.
+- Mô hình dự đoán đầu tư: Các công cụ định lượng từ dữ liệu thực tế giúp đánh giá rủi ro và tìm điểm sáng tiềm năng.
+- Lộ trình kế hoạch startup: Chiến lược hoàn chỉnh từ mô hình kinh doanh, tài chính đến các bước triển khai thực tế.
+""")
+
+# Thông tin dự án
+st.sidebar.write("""
+#### Thông tin dự án:
+- Người thực hiện: Đặng Kim Ngân
+- Học lớp: PT - CSA03
+- Mô hình: Local brand bền vững + giá cả hợp lý + trendy
+""")
 
 st.caption("UNCUTJEM | Trang chủ | 2026")
 st.caption("© 2026 Sally Dang. All rights reserved.")
