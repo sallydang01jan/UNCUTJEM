@@ -221,9 +221,9 @@ plt.close(fig)
 
 st.markdown("""### **Nhận xét**
 
-**1. Mùa Xuân – Mùa Đông:** Cùng nổi bật với trang phục giữ ấm, sản phẩm lễ hội và nhóm khách hàng 18–45 tuổi. Tuy nhiên, mùa Đông thiên về màu trầm, áo khoác; mùa Xuân ưu tiên màu sáng, váy và áo kiểu. Doanh thu mùa Xuân cao nhất (\~4,69 triệu USD), vượt mùa Đông (\~4,21 triệu USD).
+**1. Mùa Đông - Mùa Xuân:** Cùng nổi bật với trang phục giữ ấm, sản phẩm lễ hội và nhóm khách hàng 18–45 tuổi. Tuy nhiên, mùa Đông thiên về màu trầm, áo khoác; mùa Xuân ưu tiên màu sáng, váy và áo kiểu. Doanh thu mùa Xuân cao nhất (\~4,69 triệu USD), vượt mùa Đông (\~4,21 triệu USD).
 
-**2. Mùa Hè – Mùa Thu:** Cùng duy trì nhu cầu trang phục công sở, thường ngày và chất liệu thoáng nhẹ. Mùa Hè thiên về phong cách tối giản, màu sáng; mùa Thu chuyển sang phong cách thanh lịch, màu trầm. Doanh thu mùa Thu (\~4,52 triệu USD) cao hơn mùa Hè (\~4,35 triệu USD).
+**2. Mùa Hè - Mùa Thu:** Cùng duy trì nhu cầu trang phục công sở, thường ngày và chất liệu thoáng nhẹ. Mùa Hè thiên về phong cách tối giản, màu sáng; mùa Thu chuyển sang phong cách thanh lịch, màu trầm. Doanh thu mùa Thu (\~4,52 triệu USD) cao hơn mùa Hè (\~4,35 triệu USD).
 
 ### **Kết luận**
 
