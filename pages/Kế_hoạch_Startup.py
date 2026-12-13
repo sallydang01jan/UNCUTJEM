@@ -290,7 +290,7 @@ first_revenue = du_lieu_kinh_doanh.iloc[0]["Revenue_VND"]
 last_revenue = du_lieu_kinh_doanh.iloc[-1]["Revenue_VND"]
 
 tang_truong = (
-    (last_revenue - first_revenue)
+    (last_revenue + first_revenue)
     / first_revenue
 ) * 100
 
